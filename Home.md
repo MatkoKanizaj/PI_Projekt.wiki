@@ -1,8 +1,4 @@
-Specifikacija softverskih zahtjeva
-
-za
-
-**EasyParts**
+Specifikacija softverskih zahtjeva za EasyParts
 
 **Kolegij:** Programsko inženjerstvo
 
@@ -12,17 +8,17 @@ za
 
 **Datum:** 21.3.2025.
 
-# Uvod
+# 1. Uvod
 
-## Svrha
+## 1.1. Svrha
 
 Ovaj dokument definira specifikaciju softverskih zahtjeva za aplikaciju koja je namijenjena vlasniku i zaposlenicima tehnološke trgovine za jednostavnije navigiranje računalnih komponenti te kao pomoć kupcima pri odabiru kompatibilnih dijelova za njihovo računalo. Specifikacija zahtjeva je izrađena na temelju korisničkih zahtjeva dostavljenih od strane vlasnika IT trgovine. Ciljana skupina specifikacije zahtjeva su projekt menadžeri, dizajneri i programeri koji trebaju implementirati softversko rješenje, te testeri koji će provjeriti da rješenje ispunjava željene uvijete. Osim kao podloga za daljnji razvoj softverskog rješenja, ovaj dokument ima i svrhu ugovora između naručitelja (vlasnika IT trgovine) i izvođača, pa ciljana skupina čitatelja uključuje i naručitelja. Sama struktura dokumenta se temelji na predlošku definiranom u dokumentu IEEE 830-1998 Recommended Practice for Software Requirements Specifications.
 
-## Opseg
+## 1.2. Opseg
 
 Tijekom rada u IT trgovini jedan od zadataka zaposlenika te trgovine je pomaganje kupcima da si odaberu pravilne komponente računala koje će pasati njihovom trenutnom računalu ili novom računalu kojega slažu. Obzirom na to da je svako računalo drugačije i ima drugačije dijelove taj proces zaposlenicima zna oduzimati značajni dio vremena. Osim toga postoji mogućnost da neinformirani kupac kupi dio koji mu ne paše uz računalo te zbog toga dolazi do većeg nego potrebnog broja reklamacija koje također radnici moraju procesirati. Naravno tu postoji i šansa da dođe do ljudske pogreške u kojoj radnik preporuči kupcu dio, ali se kasnije ispostavi da ta komponenta ipak nije kompatibilna sa računalom kupca. Osim nezadovoljstava kupca i trgovina također pati jer bude dobila lošiju reputaciju. S obzirom na ove probleme predlaže se softversko rješenje pod nazivom EasyParts. Ovaj softver je novo rješenje koje bi bilo uklopljeno na kioske. Softver je trenutno namijenjen isključivo za upotrebu u trgovini te bi na njemu mogli raditi i zaposlenici i kupci. Zaposlenicima bi bilo omogućeno unošenje i brisanje novih i starih komponenti. Osim toga zaposlenici bi imali mogućnost kreiranja preddefiniranih konfiguracija koje bi kupci mogli pregledati, usporediti sa svojima, te urediti po njihovoj želji. Osim uređivanja već napravljenih konfiguracija kupac bi imao mogućnost napraviti sam svoje računalo od nule. U tom procesu će mu aplikacija interaktivno pomagati, provjere i upozorenja kod nekompatibilnosti dijelova, usporedba dijelova i njihovih cijena te na kraju izrada izvještaja o konfiguracijama i analizu statističkih podataka. Nakon izrade odabira dijelova računala kupac ima mogućnost te dijelove podijeliti dalje bilo to prodavaču koji će još jednom provjeriti dijelove te asistirati kupcu u njegovoj kupnji. Kupac će također imati mogućnost proslijediti si tu konfiguraciju sebi ili poznaniku na email.
 
-## Definicije, akronimi i skraćenice
+## 1.3. Definicije, akronimi i skraćenice
 
 Kiosk računalo - Samostojeći terminal s aplikacijom dostupnom korisnicima u trgovini
 
@@ -34,23 +30,23 @@ Unaprijed definirane konfiguracije - Gotovi setovi računalnih komponenti koje z
 
 Izvještaj - Dokument s detaljima o kreiranim konfiguracijama ili analizom prodaje
 
-## Reference
+## 1.4. Reference
 
 IEEE 830-1998 - Recommended Practice for Software Requirements Specifications.
 
-## Struktura dokumenta
+## 1.5. Struktura dokumenta
 
 U dugom poglavlju se opisuje interakcija kupca sa EasyParts te su navedene interakcije sa drugim sustavima i softverskim rješenjima. Zatim se opisuje
 
 _U poglavlju 2 Evaluation Manager stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom, i komunikacijskim tehnologijama. Zatim, na sažet način opisujemo osnovne funkcije koje će Evaluation Manager izvršavati, karakteristike korisnika koji će koristiti softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja. U poglavlju 3 definiramo funkcionalne zahtjeve za Evaluation Manager na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve. U poglavlju 4 definiramo nefunkcionalne zahtjeve za Evaluation Manager koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa. U poglavlju 5 vizualiziramo način interakcije korisnika s Evaluation Manager-om na način da skiciramo grafičko korisničko sučelje_
 
-# Općeniti opis
+# 2. Općeniti opis
 
-## Perspektiva proizvoda
+## 2.1. Perspektiva proizvoda
 
 EasyParts je samostalno softversko rješenje koje omogućuje zaposlenicima upravljanje katalogom računalnih komponenti, a kupcima interaktivno kreiranje konfiguracija. Ovaj softver će zamijeniti prijašnju interakciju između kupca i zaposlenika. Sustav komunicira s internom bazom podataka i omogućava pregled i ispis konfiguracija. Softversko rješenje sadrži aplikaciju koja će se nalaziti isključivo na kiosk računalima koja su locirana u poslovnici. Sa drugim sustavima koji nisu sastavni dio EasyParts, izravna interakcija nije predviđena. Nema potrebe korištenja hardverskih ili komunikacijskih tehnologija.
 
-## Funkcije proizvoda
+## 2.2. Funkcije proizvoda
 
 Klijenti koju budu koristili EasyParts mogu očekivati iduće mogućnosti:
 
@@ -62,23 +58,23 @@ Klijenti koju budu koristili EasyParts mogu očekivati iduće mogućnosti:
 - Mogućnost usporedbe različitih dijelova
 - Dijeljenje završene konfiguracije putem emaila
 
-## Karakteristike korisnika
+## 2.3. Karakteristike korisnika
 
 Korisnici za koje je ovaj softver namijenjen su zaposlenici i kupci IT trgovine. Zaposlenici će EasyParts koristiti u svrhe lakše komunikacije sa kupcima te kao alat za izradu konfiguracija te unos i brisanje komponenata. Svi zaposlenici imaju značajnu razinu računalne pismenosti i visoko tehničko znanje, ali će iskustvo među zaposlenicima varirati. Idući korisnik će biti kupac trgovine čija će znanja o računalima i računalne pismenosti jako varirati. Biti će kupaca koji možda znaju više od radnika, ali će isto tako biti kupaca koji se uopće ne razumiju u računala. Od svakog zaposlenika će se tražiti prijava u aplikaciju kako bi se mogla voditi evidencija o promjenama u bazi podataka te promjenama konfiguracije. Za kupce prijava neće biti potrebna.
 
-## Ograničenja
+## 2.4. Ograničenja
 
 Pošto EasyParts koristi preddefiniranu bazu komponenata potrebno je onemogućiti kupcima da uređuju tu bazu te će zato biti potrebno osigurati da samo ovlaštene osobe, točnije zaposlenici, mogu uređivati navedenu bazu i uz to uređivati i unaprijed konfigurirana računala. Aplikacija je namijenjena za korištenje na Windows 10 i 11 računalima. Nadalje nije uočeno potrebu za postojanjem dodatnih ograničenja pošto se ne radi o kritičnoj domeni. Karakteristike današnjih računala su dovoljne za pokretanja EasyParts.
 
-## Pretpostavke i ovisnosti
+## 2.5. Pretpostavke i ovisnosti
 
 Ažuriranje podataka o novim komponentama ovisi o zaposlenicima. Nadalje provjera kompatibilnosti je ovisi o točno definiranim specifikacijama komponenta.
 
-## Ostalo
+## 2.6. Ostalo
 
 Nema potrebe za elaboracijom dodatnih aspekata.
 
-# FUNKCIONALNI ZAHTJEVI
+# 3. FUNKCIONALNI ZAHTJEVI
 
 | **Identifikator** | FZ-1 |
 | --- | --- |
@@ -152,7 +148,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet \[1-5\]** | 2   |
 | **Izvor/Porijeklo** | Softver za odabir računalnih komponenata i sastavljanje računala u trgovini informatičke opreme |
 
-## Dinamika realizacije zahtjeva
+##3.1. Dinamika realizacije zahtjeva
 
 U prvoj verziji softvera biti će realizirani zahtjevi sa najvećim prioritetom:
 
@@ -176,37 +172,37 @@ FZ-5 – Sustav će zaposlenicima omogućiti kreiranje preddefiniranih konfigura
 
 FZ-8 - Sustav će kupcu omogućiti pregled završene konfiguracije te ispisati izvještaj koji će prikazati sve specifikacije napravljenog računala
 
-# NEFUNKCIONALNI ZAHTJEVI
+# 4. NEFUNKCIONALNI ZAHTJEVI
 
-## Izgled softvera
+## 4.1. Izgled softvera
 
 NFZ-1 – Sustav će biti prilagođen za rad na kiosk računalu
 
 NFZ-2 – Sustav će pratiti formalan stil izgleda grafičkog sučelja
 
-## Upotrebljivost softvera
+## 4.2. Upotrebljivost softvera
 
 Nema zahtijeva za upotrjebljivost softvera.
 
-## Performanse softvera
+## 4.3. Performanse softvera
 
 NFZ-3 – Sustav će istovremeno moći koristiti 10 korisnika
 
 NFZ-4 – Sustav će biti dostupan 24 sata na dan, svaki dan u godini
 
-## Izvođenje softvera i okruženje
+## 4.4. Izvođenje softvera i okruženje
 
 NFZ-5 – Sustav treba raditi na računalima koja koriste Windows 10 ili novije operacijske sustave
 
-## Sigurnost i privatnost
+## 4.5. Sigurnost i privatnost
 
 Nema zahtijeva vezano uz sigurnost i privatnost.
 
-## Ostalo
+## 4.6. Ostalo
 
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
-## SKICE ZASLONA
+## 5. SKICE ZASLONA
 
 ![Skica zaslona za prijavu zaposlenika u sustav](https://github.com/user-attachments/assets/7090a1d0-d2e3-452e-840a-d46f9a84e7ee)
 
