@@ -148,7 +148,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet \[1-5\]** | 2   |
 | **Izvor/Porijeklo** | Softver za odabir računalnih komponenata i sastavljanje računala u trgovini informatičke opreme |
 
-##3.1. Dinamika realizacije zahtjeva
+## 3.1. Dinamika realizacije zahtjeva
 
 U prvoj verziji softvera biti će realizirani zahtjevi sa najvećim prioritetom:
 
