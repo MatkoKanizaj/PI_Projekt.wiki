@@ -207,3 +207,9 @@ Nema zahtijeva vezano uz sigurnost i privatnost.
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 ## SKICE ZASLONA
+
+![image](https://github.com/user-attachments/assets/7090a1d0-d2e3-452e-840a-d46f9a84e7ee)
+
+![image](https://github.com/user-attachments/assets/714e9387-a4b7-4309-b436-eda2fd6435e4)
+
+![image](https://github.com/user-attachments/assets/8b085512-b5a6-4715-a8ef-9ce977cd136a)
